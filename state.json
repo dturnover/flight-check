@@ -4998,6 +4998,11 @@
       "at": "2026-12-01T10:56:13.585073+00:00",
       "command": "scheduled",
       "status": "stopped"
+    },
+    {
+      "at": "2026-12-02T12:27:54.096693+00:00",
+      "command": "scheduled",
+      "status": "stopped"
     }
   ],
   "stopped": true,
